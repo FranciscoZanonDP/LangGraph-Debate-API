@@ -1,0 +1,28 @@
+# Configuración del sistema de debate
+# Este archivo permite personalizar el comportamiento del sistema sin modificar código
+
+# Configuración del LLM
+llm:
+  model: "gemini-2.5-flash-lite"
+  temperature: 0.7
+  convert_system_message_to_human: true
+
+# Configuración del debate
+debate:
+  max_turns: 4
+  max_retries: 3
+  min_response_length: 5
+  min_verdict_length: 150
+  separator_width: 60
+
+# Configuración de logging
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR, CRITICAL
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: null  # null para solo consola, o ruta de archivo para guardar logs
+
+# Tema por defecto
+default_topic: "Deberíamos permitir que las IAs tengan derechos legales como los humanos"
+
+# Mensaje inicial
+initial_message: "Presenten sus argumentos iniciales."
